@@ -63,7 +63,6 @@ I'm a second-year Computing and IT student at RIT Dubai. I build web apps, AI-as
 
 - **[Lead Scout](https://github.com/UroojAslamm/lead-scout)**: LLM lead scoring with a rule-based fallback and a weekly pipeline digest.
 - **[Medical data tool](https://github.com/UroojAslamm/med-data-tool)**: downloads, validates and archives trial CSVs over FTP, with tests, Docker and CI.
-- **[Precedent](https://github.com/mod-hamza/Precedent)**: answers "why did we decide that?" from email threads. I built the React frontend.
 - **[The ER](https://github.com/ilovebuldak666/ER-App-Demo)**: voice-powered triage built at a MedHack hackathon. I worked on the patient screens and live transcription.
 
 ## Results
