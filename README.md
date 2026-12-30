@@ -47,7 +47,7 @@ I'm a second-year Computing and IT student at RIT Dubai. I build web apps, AI-as
 <h3>HVAC Showdown</h3>
 <p>Live 1v1 quiz for ASHRAE RIT Dubai. Questions on the big screen, players answer by tapping an NFC tag or scanning a QR code.</p>
 <p><code>Node.js</code> <code>Redis</code> <code>Vercel</code></p>
-<p><a href="https://github.com/UroojAslamm/hvac-showdown">Code</a></p>
+<p><a href="https://hvac-showdown.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/UroojAslamm/hvac-showdown">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://invisiblethreat.uroojaslam.me"><img src="assets/invisible-threat.jpg" alt="The Invisible Threat screenshot" width="100%"></a>
